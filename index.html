@@ -990,7 +990,7 @@ footer .big span{font-family:var(--script)}
     <div class="rsvp-card">
       <p class="eyebrow" style="color:var(--olive)">Répondez s’il vous plaît</p>
       <h2 id="rh">Will you celebrate with us?</h2>
-      <p class="by">Kindly reply on or before 4 December 2026, 11:59 PM</p>
+      <p class="by">Kindly reply on or before 10 December 2026, 11:59 PM</p>
       <div class="calado" aria-hidden="true"></div>
 
       <form id="rsvpForm" novalidate>
@@ -1041,7 +1041,7 @@ footer .big span{font-family:var(--script)}
 
       <div class="thanks" id="closed" hidden>
         <h3>RSVP is closed</h3>
-        <p>Replies closed on 4 December 2026 at 11:59 PM so we could send the gate list to the Philippine Navy. If you still need to reply, please message GD &amp; Sophie directly.</p>
+        <p>Replies closed on 10 December 2026 at 11:59 PM so we could send the gate list to the Philippine Navy. If you still need to reply, please message GD &amp; Sophie directly.</p>
       </div>
 
       <div class="thanks" id="thanks" hidden>
@@ -1241,7 +1241,7 @@ function onScroll(){
 addEventListener("scroll",onScroll,{passive:true}); onScroll();
 
 // ----- RSVP
-const RSVP_CLOSES=new Date("2026-12-04T23:59:59+08:00").getTime();
+const RSVP_CLOSES=new Date("2026-12-10T23:59:59+08:00").getTime();
 if(Date.now()>RSVP_CLOSES){document.getElementById("rsvpForm").hidden=true; document.getElementById("closed").hidden=false;}
 const form=document.getElementById("rsvpForm"), idbox=document.getElementById("idbox"), err=document.getElementById("err");
 const plusCount=document.getElementById("f-pluscount"), plusList=document.getElementById("plusList"), plusConfirmWrap=document.getElementById("plusConfirmWrap");
