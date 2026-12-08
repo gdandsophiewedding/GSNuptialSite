@@ -951,7 +951,7 @@ footer .big span{font-family:var(--script)}
     <div class="ent-row"><div class="ent-col"><div class="ent-grp"><p class="ent-t">Ring Bearer</p><ul><li>Hermogenes Esperon IV</li></ul></div><div class="ent-grp"><p class="ent-t">Coin Bearer</p><ul><li>Ryann Kenzy De la Vega</li></ul></div><div class="ent-grp"><p class="ent-t">Bible Bearer</p><ul><li>Tyrese Dolozon</li></ul></div></div><div class="ent-col"><div class="ent-grp"><p class="ent-t">Flower Girls</p><ul><li>Aaliyah Jhene Royce Mateo</li><li>Kelsey Tagacay</li><li>Maeve Dagot</li><li>Danielle Eve Jabrayilov</li></ul></div></div></div>
     <div class="ent-div" aria-hidden="true"></div>
     <div class="ent-center"><p class="ent-sub">Principal Sponsors</p></div>
-    <div class="ent-pairs"><p class="ent-t">Ninongs</p><p class="ent-t">Ninangs</p><p>Alvin Minglana</p><p>Catherine Pioquid</p><p>Hermogenes Esperon Jr.</p><p>Ruthie Esperon</p><p>Girard Pacifico Marin</p><p>Tanya Katrina Marin</p><p>Allan Fajardo</p><p>Hazel Ruth Taparan</p><p>Erik Van de Ven</p><p>Katherine Quilang</p><p>Eric Macuja</p><p>Roselle Junio</p><p>Jemmy Ramirez</p><p>Gerlyn De Guzman Tolentino</p><p class="ent-memory-t">In loving memory</p><p class="ent-memory"><span class="dec" title="In loving memory">+</span> Maria Vanessa Masangcay</p></div>
+    <div class="ent-pairs"><p class="ent-t">Ninongs</p><p class="ent-t">Ninangs</p><p>Alvin Minglana</p><p>Catherine Pioquid</p><p>Hermogenes Esperon Jr.</p><p>Ruthie Esperon</p><p>Girard Pacifico Marin</p><p>Tanya Katrina Marin</p><p>Allan Fajardo</p><p>Hazel Ruth Taparan</p><p>Erik Van de Ven</p><p>Katherine Quilang</p><p>Eric Macuja</p><p>Roselle Junio</p><p>Jemmy Ramirez</p><p>Gerlyn De Guzman Tolentino</p><p>Sidney Noel</p><p>Jackie Marcon</p><p class="ent-memory-t">In loving memory</p><p class="ent-memory"><span class="dec" title="In loving memory">+</span> Maria Vanessa Masangcay</p></div>
   </div>
 </section>
 
@@ -1214,7 +1214,10 @@ if(isPhone){
   document.getElementById("openInvite").addEventListener("click",()=>{
     hv.currentTime=0; setSound(true); cover.classList.add("open"); document.body.classList.remove("locked");
     setTimeout(()=>{cover.hidden=true;},1150);
+    // a link ending in #rsvp (e.g. the RSVP QR code) goes straight to the form
+    if(location.hash==="#rsvp") setTimeout(()=>{const r=document.getElementById("rsvp"); r.scrollIntoView({behavior:"smooth",block:"start"});},450);
   });
+  if(location.hash==="#rsvp"){ const ob=document.getElementById("openInvite"); ob.textContent="Open & RSVP"; }
   // reveal sections as they scroll in (only things below the first screen)
   if(!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window){
     const sel="main h2,section h2,.ch-text,.runner .tx,.breath>div,.ticket,.notice,.flow,.look,.palette,.dress-notes,.rsvp-card,.bank,.roll li,.epi-inner,.invite>*";
